@@ -1,0 +1,4 @@
+What is your fav cartoon?|Fav Genere
+Pokemon|Comedy
+Pokemon|Action
+Shinchan|Rom

@@ -1,0 +1,3 @@
+SURVEY_NAME=Cartoon
+MCQ|What is your fav cartoon?|Pokemon|Doraemon|Shinchan|Kitretsu|Dora
+MCQ|Fav Genere|Action|Comedy|Rom|Suspense
